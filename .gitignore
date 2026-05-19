@@ -1,0 +1,26 @@
+# Secrets & local env
+backend/.env
+.env
+*.pem
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# Node
+node_modules/
+frontend/h5/dist/
+frontend/admin/dist/
+
+# Local-only project assets
+photos/
+scripts/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
